@@ -6,7 +6,7 @@ import (
 	"io"
 	"log"
 
-	"github.com/itsksaurabh/udemy/grpc/stream/server-streaming/countdown/countdownpb"
+	"github.com/itsksaurabh/go-grpc-examples/stream/server-streaming/countdown/countdownpb"
 	"google.golang.org/grpc"
 )
 

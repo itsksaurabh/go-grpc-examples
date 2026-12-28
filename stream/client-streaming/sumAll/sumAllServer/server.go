@@ -5,7 +5,7 @@ import (
 	"log"
 	"net"
 
-	sumallpb "github.com/itsksaurabh/udemy/grpc/stream/client-streaming/sumAll/sumAllpb"
+	sumallpb "github.com/itsksaurabh/go-grpc-examples/stream/client-streaming/sumAll/sumAllpb"
 	"google.golang.org/grpc"
 )
 

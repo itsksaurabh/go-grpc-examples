@@ -6,7 +6,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/itsksaurabh/udemy/grpc/stream/client-streaming/sumAll/sumAllpb"
+	"github.com/itsksaurabh/go-grpc-examples/stream/client-streaming/sumAll/sumAllpb"
 
 	"google.golang.org/grpc"
 )
