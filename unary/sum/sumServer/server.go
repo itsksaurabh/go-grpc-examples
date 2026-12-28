@@ -5,7 +5,7 @@ import (
 	"log"
 	"net"
 
-	"github.com/itsksaurabh/udemy/grpc/unary/sum/sumpb"
+	"github.com/itsksaurabh/go-grpc-examples/unary/sum/sumpb"
 	"google.golang.org/grpc"
 )
 
